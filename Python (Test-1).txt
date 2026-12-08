@@ -1,0 +1,199 @@
+1. What
+is Python, do you know who created Python?
+Ans.  Python is a high-level, general-purpose, interpreted programming language.
+
+2. Tell
+me when was the first version of python released? What is the current version
+of Python
+
+Ans. (1) released in February 1991
+(2) The latest feature series is Python 3.15 (released October 9, 2026
+
+3. Where
+is Python being used? Tell me the areas.
+Ans.  Building websites and web applications
+AI, Machine learning, Game Development, cybersecurity
+
+
+5. What
+is PEP 8,
+and why do developers use it?
+Ans. PEP 8 is the official Python style guide. It provides guidelines for writing clean, readable, and consistent Python code.
+EP 8 Python की एक Style Guide (स्टाइल गाइड) है। यह बताती है कि Python का कोड किस तरह साफ-सुथरे और सही तरीके से लिखना चाहिए।
+
+
+6. What
+is pip
+and why do we use it?
+Ans. इसका उपयोग Python में external libraries और packages को install, update और uninstall करने के लिए किया जाता है।
+
+
+7. What
+is the difference between high-level and low-level languages? Give an
+example of each.
+Ans. High-level language ऐसी programming language होती है जिसे इंसान आसानी से पढ़ और समझ सकता है।
+Low-level language कंप्यूटर के hardware के अधिक करीब होती है।
+
+
+8. What
+is the difference between an interpreted language and a compiled
+language? Explain with examples.
+
+Ans.  Compiled language में program को सामान्यतः execution से पहले machine code या executable form में translate किया जाता है।
+Interpreted language में program को interpreter की मदद से execute किया जाता है।
+
+
+9. What
+is the difference between statically typed and dynamically typed language?
+Explain with examples.
+
+Ans. Statically typed language में variables का data type सामान्यतः compile time पर check किया जाता है।
+Dynamically typed language में data type runtime पर निर्धारित और check होता है।
+Java में integer variable को बाद में string assign नहीं कर सकते, लेकिन Python में एक variable अलग-अलग समय पर अलग-अलग types की values रख सकता है।
+
+
+10. What
+is the difference between strongly typed and weakly typed language? Explain
+with examples.
+
+Ans.  Strongly typed language में incompatible data types को बिना उचित conversion के आसानी से combine नहीं किया जा सकता।
+Weakly typed language में कुछ परिस्थितियों में automatic type conversion हो सकता है।
+उदाहरण:
+•	Python: Strongly typed
+•	JavaScript: अक्सर weakly typed कहा जाता है।
+
+
+11. How
+does CPython
+run a Python program end to end?
+
+Explain Each
+One
+
+
+a) Source File?
+
+
+b) Byte code
+(.pyc
+file)?
+
+
+c)  PVM?
+
+
+d) __pycach__?
+
+
+12. Why
+do we say that  CPython is compiled as well as interpreted
+language?
+ Ans = हम CPython को compiled और interpreted दोनों कहते हैं क्योंकि इसमें दोनों processes होती हैं।
+
+13. What
+are the differences among CPython, PyPy, Jython, and IronPython? Explain with
+examples.
+•	Ans= CPython: Python का standard implementation है।
+•	PyPy: JIT compilation का उपयोग करता है, जिससे कुछ programs तेजी से चल सकते हैं।
+•	Jython: Java Virtual Machine पर काम करता है और Java libraries के साथ integration देता है।
+•	IronPython: .NET platform के साथ Python integration प्रदान करता है।
+
+
+
+14. What
+are variables
+and keywords
+in Python? Tell me Five Naming rule of variable in Python.
+
+Ans=  (1) Variable एक नाम होता है जिसका उपयोग किसी value को refer करने के लिए किया जाता है
+(2)  Keywords Python के reserved words होते हैं जिनका पहले से एक special meaning होता है।
+इनका उपयोग सामान्य variable names के रूप में नहीं कर सकते।
+
+Python में variable naming के पाँच मुख्य नियम हैं:
+1.	Variable की शुरुआत letter या underscore से होनी चाहिए।
+2.	Variable की शुरुआत number से नहीं हो सकती।
+3.	Letters, numbers और underscore का उपयोग कर सकते हैं।
+4.	Variable name में spaces और सामान्य special characters नहीं होने चाहिए।
+5.	Python keywords को variable name नहीं बना सकते।
+एक और जरूरी बात: Python case-sensitive है।
+
+
+15. What
+are Python's common built-in data types? Name all.
+
+Interview ans : Python में commonly used data types में int, float, complex, bool, str, list, tuple, dict, set और NoneType शामिल हैं।
+
+
+
+
+16. Explain
+Naming
+conventions. How should Python variables, functions, classes, and constants
+be named? Explain snake_case, camelCase, PascalCase, and UPPER_SNAKE_CASE
+(SCREAMING_SNAKE_CASE).
+
+
+17. What
+is the difference between type () and isinstance()? Explain with
+examples.
+•	type() किसी variable का exact data type बताता है।
+•	isinstance() चेक करता है कि कोई object किसी particular class या उसकी subclass का है या नहीं।
+
+18. What
+is the walrus
+operator (: =)?
+Ans : Walrus Operator (:=) का उपयोग किसी expression के अंदर variable को value assign करने के लिए किया जाता है।
+
+
+19. What
+is the difference between == and is Operator? Explain with examples.
+
+•	Ans: == दो values बराबर हैं या नहीं, यह चेक करता है।
+•	is चेक करता है कि दो variables एक ही object को refer कर रहे हैं या नहीं।
+
+20. What
+is the difference between / and // in Python? Explain with positive and
+negative examples.
+
+•	Ans: / का उपयोग सामान्य भाग देने के लिए होता है।
+•	// का उपयोग Floor Division के लिए होता है, जो result को नीचे की ओर पूर्णांक तक ले जाता है।
+
+
+21. What
+is the difference between implicit and explicit type conversion? Explain
+with examples.
+
+•	Ans: Implicit Conversion: Python अपने आप एक data type को दूसरे data type में बदल देता है।
+•	Explicit Conversion: Programmer खुद एक data type को दूसरे data type में बदलता है।
+
+
+22. What
+are membership, identity, logical, and bitwise operators. Tell me the name of
+all.
+
+
+a) How does a chained
+comparison such as a < b < c work?
+Ans: 1. Membership Operators (सदस्यता ऑपरेटर)
+[in, not in]
+2. Identity Operators (पहचान ऑपरेटर)
+[is, is not]
+3. Logical Operators (लॉजिकल ऑपरेटर)
+[and,or,not]
+4. Bitwise Operators (बिटवाइज ऑपरेटर)
+Operator	Name
+&	AND
+\|	OR
+^	XOR
+~	NOT
+<<	Left Shift
+>>	Right Shift
+
+
+
+23. What are operator precedence and associativity in
+Python? Explain how they determine the order in which operators are evaluated,
+with examples.
+•	Ans: Operator Precedence यह निर्धारित करता है कि किसी expression में कौन-सा operator पहले execute होगा।
+•	Associativity यह निर्धारित करती है कि समान precedence वाले operators किस दिशा में evaluate होंगे।
+
